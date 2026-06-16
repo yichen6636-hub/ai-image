@@ -1,0 +1,29 @@
+﻿# Dependencies
+node_modules/
+
+# Build output
+.next/
+
+# Environment
+.env.local
+.env*.local
+
+# Generated images (dynamic)
+public/generated/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temp
+.npm-cache/
